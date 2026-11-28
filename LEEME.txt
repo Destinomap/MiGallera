@@ -1,0 +1,2 @@
+Mi Gallera 6.0
+Sirve esta carpeta por HTTPS o localhost. Abre index.html e instala desde el navegador si es compatible. Los datos y archivos se guardan localmente por origen. Exporta los registros JSON y descarga fotos/documentos/videos de las galerías por separado. No hay sincronización. La compatibilidad móvil requiere pruebas.
